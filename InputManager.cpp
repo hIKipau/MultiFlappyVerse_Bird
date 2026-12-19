@@ -11,7 +11,8 @@ namespace hIKipau {
         }else {
             return false;
         }
-
+        
+        return false;     
     }
 
     sf::Vector2i InputManager::GetMousePosition(sf::RenderWindow &window) {

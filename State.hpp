@@ -11,7 +11,7 @@ namespace hIKipau {
 
         virtual void Pause(){} // Сделать чисто виртуальной, если требуется
         virtual void Resume() {}
-        // virtual ~State() {} // Виртуальный деструктор
+        virtual ~State() = default; // Виртуальный деструктор
     };
 
 }
